@@ -1,0 +1,7 @@
+initialize: git init
+stage: git add .
+commit: git commit -m "worked on my karibu website"
+push: git push -u origin main master
+    ensure: add remote url for rep: git remote add origin url
+    confirm: git remote -v
+push: git push -u origin main master
